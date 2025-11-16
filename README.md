@@ -48,11 +48,11 @@
 5. 特定バージョンの Chromium を事前に配布したい場合は、環境変数 `PUPPETEER_CACHE_DIR` でキャッシュ先を共有ストレージに指定し、`npx puppeteer browsers install chrome` 後にキャッシュを展開してください。
 6. 企業内ネットワークで独自のダウンロードミラーを利用する場合は `PUPPETEER_DOWNLOAD_BASE_URL` を設定することで、Puppeteer がブラウザを取得する URL を切り替えられます。
 
-## 使い方
+## セットアップ手順 & 使い方
 
 1. 依存関係を導入
    ```bash
-   npm install
+   npm ci
    ```
 2. テンプレートを複製して `pages.json` を作成
    ```bash
