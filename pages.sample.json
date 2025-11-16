@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://example.com",
+  "outputDir": "mock",
+  "waitUntil": "networkidle0",
+  "viewport": { "width": 1280, "height": 720 },
+  "pages": [
+    {
+      "path": "/",
+      "waitForSelector": "#app"
+    }
+  ]
+}

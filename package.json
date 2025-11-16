@@ -1,0 +1,35 @@
+{
+  "name": "web-static-mock",
+  "version": "0.1.0",
+  "description": "WEBサイトのHTMLをモックとして保存するCLI",
+  "type": "module",
+  "main": "dist/build-mock.js",
+  "bin": {
+    "web-static-mock": "dist/build-mock.js"
+  },
+  "scripts": {
+    "build": "tsc --project tsconfig.json",
+    "mock": "npm run build && node dist/build-mock.js",
+    "capture": "npm run build && node dist/capture-current.js",
+    "test": "vitest run"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "puppeteer",
+    "mock",
+    "static-html",
+    "snapshot"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^23.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.5.4",
+    "typescript": "^5.6.3",
+    "vitest": "^1.6.1"
+  }
+}
